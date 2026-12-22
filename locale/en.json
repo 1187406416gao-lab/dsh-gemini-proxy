@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gemini proxy route",
+    "description": "Routes DSH Gemini API upstream traffic through a local HTTP proxy (default http://127.0.0.1:7897) by keeping the billion-context upstream route table in sync. Adds three model tools: gemini_proxy_status (read-only state and route drift), gemini_proxy_verify (CONNECT/TLS/HTTPS check through the proxy, no API key needed), and gemini_proxy_configure (save proxyUrl/hosts/enabled/biliAdminUrl/timeoutMs via the profile config editor and re-apply). Requires billion-context (admin API on 127.0.0.1:18787) and a running HTTP/HTTPS proxy; SOCKS and PAC are not supported. Disabling the plugin stops future syncs but does not delete existing route entries. If Google returns 401/403 or 400 API_KEY_INVALID, that is an upstream/key issue, not transport; Gemini API keys must be sent via x-goog-api-key or ?key=, not as Authorization: Bearer."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gemini 代理通道",
+    "description": "通过同步 billion-context 上游路由表，让 DSH 的 Gemini API 请求走本地 HTTP 代理（默认 http://127.0.0.1:7897）。提供三个工具：gemini_proxy_status（只读查看状态与路由漂移）、gemini_proxy_verify（经代理做 CONNECT/TLS/HTTPS 连通性验证，不需要 API Key）、gemini_proxy_configure（经配置编辑器保存 proxyUrl/hosts/enabled/biliAdminUrl/timeoutMs 并重新应用）。依赖 billion-context（管理接口 127.0.0.1:18787）和运行中的 HTTP/HTTPS 代理；不支持 SOCKS 与 PAC。禁用插件后不再同步，但不会删除既有路由。若 Google 返回 401/403 或 400 API_KEY_INVALID，属于上游或密钥问题，与网络通道无关；Gemini API Key 需通过 x-goog-api-key 或 ?key= 传递，不能当作 Authorization: Bearer 使用。"
+  }
+}

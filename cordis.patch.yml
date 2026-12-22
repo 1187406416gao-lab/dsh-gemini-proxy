@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-gemini-proxy
+      name: dsh-gemini-proxy
+      config:
+        enabled: true
+        proxyUrl: http://127.0.0.1:7897
+        hosts:
+          - https://generativelanguage.googleapis.com
+        biliAdminUrl: http://127.0.0.1:18787
+        timeoutMs: 8000
